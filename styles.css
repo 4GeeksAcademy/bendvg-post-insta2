@@ -1,0 +1,56 @@
+.bodyGround {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px;
+
+}
+
+.postIg {
+    height: 500px;
+    width: 385px;
+    background-color: white;
+}
+
+.titleDiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.name {
+    display: flex;
+    gap: 15px;
+
+    align-items: center;
+}
+
+.sTitle {
+    font-size: smaller;
+    margin: 0;
+}
+
+.imageCont {
+    display: flex;
+}
+
+.image {
+    object-fit: contain;
+    width: 100%;
+}
+
+.eventos {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.piePost {
+    padding: 0 10px 10px 10px;
+}
+
+.sTxt {
+    font-size: smaller;
+}
